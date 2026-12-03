@@ -113,13 +113,13 @@
         "android": {
           "appId": "reminder",
           "platform": "android",
-          "version": "3.3.0",
-          "build": 182,
-          "notes": "Reminder 3.3.0: Fixed reliability alert mismatch and transparent Repeat sheet, streamlined Settings, mobile UX polish across all screens, and optional Google login with self-hosted server sync.",
+          "version": "3.3.1",
+          "build": 183,
+          "notes": "Reminder 3.3.1: Guaranteed offline-to-server DB sync immediately on Google login, 800ms debounced sync with queued follow-ups, background flush, and auto-sync on reconnect.",
           "sizeBytes": 89213769,
-          "sha256": "22550738d5ede60b7f55a3633abe5d8b75c2d871da03cfc4938e55617cac2df5",
+          "sha256": "2b97b4973982a18226135496fa567d4c2315cbe9d71f33363d85670c0effb862",
           "fileName": "reminder-publish.apk",
-          "createdAt": 1796306564633,
+          "createdAt": 1796307694796,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/reminder/Reminder.apk"
         }
       }
