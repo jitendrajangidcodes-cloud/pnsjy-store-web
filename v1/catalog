@@ -113,13 +113,13 @@
         "android": {
           "appId": "reminder",
           "platform": "android",
-          "version": "3.2.1",
-          "build": 181,
-          "notes": "Reminder 3.2.1: Direct Today reminders, eliminated next-day card confusion, added all-caught-up banner and quick Reset to Today.",
-          "sizeBytes": 89012581,
-          "sha256": "ee5f25797bd32e55689963fb622d644021bb1a0013f4bcb677022758453af454",
+          "version": "3.3.0",
+          "build": 182,
+          "notes": "Reminder 3.3.0: Fixed reliability alert mismatch and transparent Repeat sheet, streamlined Settings, mobile UX polish across all screens, and optional Google login with self-hosted server sync.",
+          "sizeBytes": 89213769,
+          "sha256": "22550738d5ede60b7f55a3633abe5d8b75c2d871da03cfc4938e55617cac2df5",
           "fileName": "reminder-publish.apk",
-          "createdAt": 1795007870000,
+          "createdAt": 1796306564633,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/reminder/Reminder.apk"
         }
       }
