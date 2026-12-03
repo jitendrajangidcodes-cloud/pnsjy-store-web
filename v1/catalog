@@ -141,13 +141,13 @@
         "android": {
           "appId": "store",
           "platform": "android",
-          "version": "2.4.8",
-          "build": 83,
-          "notes": "Add Share PNSJY Store option (native share sheet + copy link) and fix stale icon flash on load",
-          "sizeBytes": 62709029,
-          "sha256": "090f11d6ffc9d32aa050cf14b0573d68d49fdfcaa06d21f8b105cde2755187dc",
+          "version": "2.5.0",
+          "build": 84,
+          "notes": "Simplified single-screen store, required Google sign-in, reliable resumable downloads, and local redacted diagnostics log",
+          "sizeBytes": 53302498,
+          "sha256": "85dec57b6bf4006e25c3cf47811994e4ff5ea7a05c142449d26c1f40a2a32ab6",
           "fileName": "pnsjy-store.apk",
-          "createdAt": 1795686422196,
+          "createdAt": 1796306260000,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/store/pnsjy-store.apk"
         }
       }
@@ -209,5 +209,5 @@
       }
     }
   ],
-  "generatedAt": 1795691630868
+  "generatedAt": 1796306260000
 }
