@@ -39,31 +39,31 @@
       "requiresAccount": true,
       "packageId": "com.pnsjy.movie_browser",
       "about": "Browse and play movies and TV shows on Android phones and Android TV. Sign in with Google (an admin approves new accounts). On a TV, scan the QR code with the Movie Browser app on your phone to sign in.",
-      "requirements": "Android 7 or newer. Sign-in needs admin approval.",
+      "requirements": "Android 7 or newer. Sign-in by invite: ask the admin for access.",
       "screenshots": [],
       "platforms": {
         "android-tv": {
           "appId": "moviebrowser",
           "platform": "android-tv",
-          "version": "1.8.0",
-          "build": 2042,
-          "notes": "NetMirror-inspired Mobile & Android TV UI with branded OTT Hub, fixed search & live autocomplete (api2.imdb4.shop), fixed OTT/country/trending endpoints, self-healing netmirror.gold host discovery, disk rail cache, OSS resized thumbnails, and Similar Titles.",
-          "sizeBytes": 116023036,
-          "sha256": "02469b5b32cfa9fa8a0abca2ce3fdc6c7ebdb8627d18ce81aa19fb0496662d24",
+          "version": "1.9.0",
+          "build": 2043,
+          "notes": "Movie Browser 1.9.0: sign in with your PNSJY email and password on phone and TV (invite only). Sign-in works again; cloud backup and TV pairing removed.",
+          "sizeBytes": 98881245,
+          "sha256": "9691b5a089c551e0531b0acbde2e062707e54fc6baaa1fd1a07a397fb2cde4ca",
           "fileName": "tv.apk",
-          "createdAt": 1795703422186,
+          "createdAt": 1796474880051,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/moviebrowser/MovieBrowser.apk"
         },
         "android-mobile": {
           "appId": "moviebrowser",
           "platform": "android-mobile",
-          "version": "1.8.0",
-          "build": 2042,
-          "notes": "NetMirror-inspired Mobile & Android TV UI with branded OTT Hub, fixed search & live autocomplete (api2.imdb4.shop), fixed OTT/country/trending endpoints, self-healing netmirror.gold host discovery, disk rail cache, OSS resized thumbnails, and Similar Titles.",
-          "sizeBytes": 116023036,
-          "sha256": "02469b5b32cfa9fa8a0abca2ce3fdc6c7ebdb8627d18ce81aa19fb0496662d24",
+          "version": "1.9.0",
+          "build": 2043,
+          "notes": "Movie Browser 1.9.0: sign in with your PNSJY email and password on phone and TV (invite only). Sign-in works again; cloud backup and TV pairing removed.",
+          "sizeBytes": 98881245,
+          "sha256": "9691b5a089c551e0531b0acbde2e062707e54fc6baaa1fd1a07a397fb2cde4ca",
           "fileName": "mobile.apk",
-          "createdAt": 1795703422186,
+          "createdAt": 1796474880051,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/moviebrowser/MovieBrowser.apk"
         },
         "linux": {
@@ -169,13 +169,13 @@
         "android": {
           "appId": "twinclean",
           "platform": "android",
-          "version": "1.10.2",
-          "build": 20,
-          "notes": "Migrate to server-free fleet control and dedicated GCP project",
-          "sizeBytes": 62295311,
-          "sha256": "33af74b7d1e7ce774e02338bafb2c9755d6ffe9d246880d11c8a7668c8c4f322",
+          "version": "1.11.0",
+          "build": 21,
+          "notes": "TwinClean 1.11.0: sign in with your PNSJY email and password (invite only). Sign-in works again; cloud backup removed.",
+          "sizeBytes": 61492321,
+          "sha256": "6d7171a45c25fe164caa24b2db781ba33545e7e9e81c5efddcf7d442387cc6c9",
           "fileName": "twinclean-publish.apk",
-          "createdAt": 1793517358506,
+          "createdAt": 1796474880051,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/twinclean/twinclean.apk"
         }
       }
@@ -209,5 +209,5 @@
       }
     }
   ],
-  "generatedAt": 1796306260000
+  "generatedAt": 1796474880051
 }
