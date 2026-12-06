@@ -169,13 +169,13 @@
         "android": {
           "appId": "twinclean",
           "platform": "android",
-          "version": "1.11.0",
-          "build": 21,
-          "notes": "TwinClean 1.11.0: sign in with your PNSJY email and password (invite only). Sign-in works again; cloud backup removed.",
-          "sizeBytes": 61492321,
-          "sha256": "6d7171a45c25fe164caa24b2db781ba33545e7e9e81c5efddcf7d442387cc6c9",
+          "version": "1.12.0",
+          "build": 22,
+          "notes": "TwinClean 1.12.0: works without signing in, nothing sent to any server, in-app updates come from the PNSJY Store with checksum checks.",
+          "sizeBytes": 61443173,
+          "sha256": "c40e751e9d90632a51b4aa9ad2287ea69a15b61c0e823a9a39b68eb984a3d8f7",
           "fileName": "twinclean-publish.apk",
-          "createdAt": 1796474880051,
+          "createdAt": 1796524507096,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/twinclean/twinclean.apk"
         }
       }
