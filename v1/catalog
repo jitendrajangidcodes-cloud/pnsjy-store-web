@@ -113,13 +113,13 @@
         "android": {
           "appId": "reminder",
           "platform": "android",
-          "version": "3.4.0",
-          "build": 185,
-          "notes": "Reminder 3.4.0 - Easier to find things, clearer errors, calmer screens",
-          "sizeBytes": 89457438,
-          "sha256": "124543bc412a1a4ab09bf7262f929c519960df04915f6f27c7094769aebf2915",
+          "version": "3.4.1",
+          "build": 186,
+          "notes": "Reminder 3.4.1 - Fixes \"App not installed\" when updating",
+          "sizeBytes": 89541505,
+          "sha256": "d93984767f1ac6c1a0dee45ef785e7bf5b4b7f0fd58949dcdaf5cb2de3009521",
           "fileName": "reminder-publish.apk",
-          "createdAt": 1796527996609,
+          "createdAt": 1796532311933,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/reminder/Reminder.apk"
         }
       }
