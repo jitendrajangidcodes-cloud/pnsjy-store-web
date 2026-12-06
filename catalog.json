@@ -141,13 +141,13 @@
         "android": {
           "appId": "store",
           "platform": "android",
-          "version": "2.5.0",
-          "build": 84,
-          "notes": "Simplified single-screen store, required Google sign-in, reliable resumable downloads, and local redacted diagnostics log",
-          "sizeBytes": 53302498,
-          "sha256": "85dec57b6bf4006e25c3cf47811994e4ff5ea7a05c142449d26c1f40a2a32ab6",
+          "version": "2.6.0",
+          "build": 85,
+          "notes": "PNSJY Store 2.6.0: apps grouped into Updates, Installed and Available; each app says whether it needs an account; clearer download progress and errors with Retry; a two-step guide when an app must be reinstalled.",
+          "sizeBytes": 53532754,
+          "sha256": "5c08272832263a66f9e625223023cd10ba199517da8297ad26379dd4106fb213",
           "fileName": "pnsjy-store.apk",
-          "createdAt": 1796306260000,
+          "createdAt": 1796525299946,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/store/pnsjy-store.apk"
         }
       }
