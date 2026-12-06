@@ -113,13 +113,13 @@
         "android": {
           "appId": "reminder",
           "platform": "android",
-          "version": "3.3.1",
-          "build": 183,
-          "notes": "Reminder 3.3.1: Guaranteed offline-to-server DB sync immediately on Google login, 800ms debounced sync with queued follow-ups, background flush, and auto-sync on reconnect.",
-          "sizeBytes": 89213769,
-          "sha256": "2b97b4973982a18226135496fa567d4c2315cbe9d71f33363d85670c0effb862",
+          "version": "3.3.2",
+          "build": 184,
+          "notes": "Reminder 3.3.2: links that mark a reminder done now ask first; only the real alarm can show over the lock screen; backups no longer copy app data; sync to the unfinished server fails quietly.",
+          "sizeBytes": 89246593,
+          "sha256": "3927fe05397ada670f172e3d653e50ead3d54fa09772bc9b110e7aab0f228a9f",
           "fileName": "reminder-publish.apk",
-          "createdAt": 1796307694796,
+          "createdAt": 1796523969738,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/reminder/Reminder.apk"
         }
       }
