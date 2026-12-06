@@ -43,3 +43,7 @@ Serves `catalog.json`, `v1/catalog`, and content-hashed `assets/icons/*.png?v=<s
 
 ### F4 - Public Web Storefront Catalog UI
 *Status: RETIRED - replaced by native PNSJY Store Android app + shareable direct APK download link.*
+
+### F5 - Download page UX polish (2026-12-06)
+Short "Download for Android" button, plain version/size line, plain install steps, SHA-256 folded into a "File check" disclosure, a hint for non-Android visitors, 52px button with focus ring, safe-area padding. Checked at 360/390/1280, light and dark.
+*Status: BUILT-AWAITING-VERIFY*

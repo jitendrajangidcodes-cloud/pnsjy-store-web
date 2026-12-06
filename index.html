@@ -9,7 +9,7 @@
 <link rel="icon" type="image/png" href="assets/brand/pnsjy-mark.png">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <meta name="theme-color" content="#0a0e1a">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <main class="page">
@@ -19,19 +19,24 @@
     <p class="subtitle">Install and automatically update all PNSJY apps on Android.</p>
 
     <a id="download-btn" class="download-btn" href="https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/store/pnsjy-store.apk" download>
-      Download PNSJY Store APK
+      Download for Android
     </a>
 
-    <div id="release-meta" class="meta">Loading latest version...</div>
-    <div id="release-sha" class="sha" hidden></div>
+    <p id="release-meta" class="meta" aria-live="polite">Checking latest version...</p>
+    <p id="device-hint" class="hint" hidden>This app is for Android phones. Open this page on your Android phone to install it.</p>
 
-    <ol class="steps">
-      <li>Tap <strong>Download PNSJY Store APK</strong> above.</li>
-      <li>Open the downloaded file and allow <strong>Install unknown apps</strong> if prompted.</li>
-      <li>Sign in with your Google account to browse and install apps.</li>
+    <ol class="steps" aria-label="How to install">
+      <li>Tap <strong>Download for Android</strong>.</li>
+      <li>Open the downloaded file. If Android asks, allow <strong>Install unknown apps</strong> for your browser.</li>
+      <li>Open PNSJY Store and sign in with Google to install apps.</li>
     </ol>
+
+    <details id="release-check" class="check" hidden>
+      <summary>File check (SHA-256)</summary>
+      <code id="release-sha" class="sha"></code>
+    </details>
   </section>
-  <footer class="footer">PNSJY Store &middot; Direct Android Installer</footer>
+  <footer class="footer">PNSJY Store &middot; Install and update PNSJY apps</footer>
 </main>
 <script src="store-download.js" defer></script>
 </body>
