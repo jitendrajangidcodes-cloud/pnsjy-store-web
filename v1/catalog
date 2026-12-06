@@ -113,13 +113,13 @@
         "android": {
           "appId": "reminder",
           "platform": "android",
-          "version": "3.3.2",
-          "build": 184,
-          "notes": "Reminder 3.3.2: links that mark a reminder done now ask first; only the real alarm can show over the lock screen; backups no longer copy app data; sync to the unfinished server fails quietly.",
-          "sizeBytes": 89246593,
-          "sha256": "3927fe05397ada670f172e3d653e50ead3d54fa09772bc9b110e7aab0f228a9f",
+          "version": "3.4.0",
+          "build": 185,
+          "notes": "Reminder 3.4.0 - Easier to find things, clearer errors, calmer screens",
+          "sizeBytes": 89457438,
+          "sha256": "124543bc412a1a4ab09bf7262f929c519960df04915f6f27c7094769aebf2915",
           "fileName": "reminder-publish.apk",
-          "createdAt": 1796523969738,
+          "createdAt": 1796527996609,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/reminder/Reminder.apk"
         }
       }
