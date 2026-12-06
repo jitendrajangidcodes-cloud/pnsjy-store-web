@@ -17,13 +17,13 @@
         "android": {
           "appId": "mirrordrive",
           "platform": "android",
-          "version": "1.6.0",
-          "build": 64,
-          "notes": "MirrorDrive 1.6.0: sign in with just your Google account (no approval step), no user records sent anywhere, in-app updates from the PNSJY Store with size and checksum checks.",
-          "sizeBytes": 108355800,
-          "sha256": "f0c423f512e53ebf37266e6b3ff3c051595c151399d00f1ca212b8f477806f70",
+          "version": "1.7.0",
+          "build": 65,
+          "notes": "Mirror 1.7.0 - Bottom tabs, an Activity screen and plain-word sync status",
+          "sizeBytes": 108651620,
+          "sha256": "9b1f597ec32af6ac48b345faedbc0efe457103b5a20be73ae39c2246921cbf8c",
           "fileName": "mirrordrive.apk",
-          "createdAt": 1796523901110,
+          "createdAt": 1796528860617,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/mirrordrive/mirrordrive.apk"
         }
       }
