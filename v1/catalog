@@ -197,13 +197,13 @@
         "android": {
           "appId": "wallpaper",
           "platform": "android",
-          "version": "1.9.0",
-          "build": 17,
-          "notes": "Wallpapers 1.9.0: signed with a new release key (uninstall the old version once, then install). Diagnostics log stays on your phone; no data sent to any server; phone backups no longer copy app data.",
-          "sizeBytes": 53978032,
-          "sha256": "14a154c4e404116c2880f9d1aeaff1df0d7909267ea1eed56e12475adc716b26",
+          "version": "1.10.0",
+          "build": 18,
+          "notes": "Wallpaper 1.10.0 - Smoother feed, clearer viewer, better tabs",
+          "sizeBytes": 54579791,
+          "sha256": "083a9122af2cec193fb567b5ceb610189b42a23a3c9c73205c432074e93d8ee6",
           "fileName": "wallpaper-publish.apk",
-          "createdAt": 1796522965846,
+          "createdAt": 1796529232265,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/wallpaper/Wallpaper.apk"
         }
       }
