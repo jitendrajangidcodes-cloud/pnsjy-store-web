@@ -45,13 +45,13 @@
         "android-tv": {
           "appId": "moviebrowser",
           "platform": "android-tv",
-          "version": "1.10.0",
-          "build": 2044,
-          "notes": "Movie Browser 1.10.0: works without signing in (sign-in optional), nothing sent to any server, in-app updates from the PNSJY Store with checksum checks.",
-          "sizeBytes": 98799233,
-          "sha256": "3f0551987b6cba612c96d04a1aa47807269207a47a654a7d04e8680ef4e76f42",
+          "version": "1.11.0",
+          "build": 2045,
+          "notes": "Movie Browser 1.11.0 - Phone tabs, a real Settings screen, friendlier messages",
+          "sizeBytes": 99025880,
+          "sha256": "cb76897f05558139ca750b3797acd1bd4ca95108df12049c8c31fd551d706b38",
           "fileName": "tv.apk",
-          "createdAt": 1796524890154,
+          "createdAt": 1796528375675,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/moviebrowser/MovieBrowser.apk"
         },
         "android-mobile": {
