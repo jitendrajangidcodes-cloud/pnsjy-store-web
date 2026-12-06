@@ -113,13 +113,13 @@
         "android": {
           "appId": "reminder",
           "platform": "android",
-          "version": "3.4.1",
-          "build": 186,
-          "notes": "Reminder 3.4.1 - Fixes \"App not installed\" when updating",
-          "sizeBytes": 89541505,
-          "sha256": "d93984767f1ac6c1a0dee45ef785e7bf5b4b7f0fd58949dcdaf5cb2de3009521",
+          "version": "3.5.0",
+          "build": 187,
+          "notes": "Reminder 3.5.0 - Location reminders that really ring, plus the right app icon",
+          "sizeBytes": 89528935,
+          "sha256": "93a7ba032950a12c235e8bd4ba364225a3a4f91362cea9f489d29649211f679e",
           "fileName": "reminder-publish.apk",
-          "createdAt": 1796532311933,
+          "createdAt": 1796534322049,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/reminder/Reminder.apk"
         }
       }
