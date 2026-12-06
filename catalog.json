@@ -169,13 +169,13 @@
         "android": {
           "appId": "twinclean",
           "platform": "android",
-          "version": "1.12.0",
-          "build": 22,
-          "notes": "TwinClean 1.12.0: works without signing in, nothing sent to any server, in-app updates come from the PNSJY Store with checksum checks.",
-          "sizeBytes": 61443173,
-          "sha256": "c40e751e9d90632a51b4aa9ad2287ea69a15b61c0e823a9a39b68eb984a3d8f7",
+          "version": "1.13.0",
+          "build": 23,
+          "notes": "TwinClean 1.13.0 - Safer cleaning, Keep or Remove per copy, bottom tabs",
+          "sizeBytes": 62510913,
+          "sha256": "90822de7c98a68952ab38ee301fb297188c60a0763cd0cd115bdecf6edea52c4",
           "fileName": "twinclean-publish.apk",
-          "createdAt": 1796524507096,
+          "createdAt": 1796529058462,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/twinclean/twinclean.apk"
         }
       }
