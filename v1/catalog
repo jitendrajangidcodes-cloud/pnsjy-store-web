@@ -45,13 +45,13 @@
         "android-tv": {
           "appId": "moviebrowser",
           "platform": "android-tv",
-          "version": "1.12.2",
-          "build": 2048,
-          "notes": "Release v1.12.2: Series year-range badges, per-season release years & duration cleanup",
+          "version": "1.12.3",
+          "build": 2049,
+          "notes": "Release v1.12.3: Android TV D-pad focusable dub pills, season years & grid badges",
           "sizeBytes": 99387092,
-          "sha256": "e9b090b6410137240778282d94b23c86adad2505cae80c067b8db7ee563b8b84",
+          "sha256": "15e6f90b56cea31c7e491030a6a3c0fd6cf75e538f142e8ced79201794b9a723",
           "fileName": "tv.apk",
-          "createdAt": 1796659413936,
+          "createdAt": 1796659633759,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/moviebrowser/MovieBrowser.apk"
         },
         "android-mobile": {
