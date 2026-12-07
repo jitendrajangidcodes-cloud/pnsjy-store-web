@@ -153,34 +153,6 @@
       }
     },
     {
-      "appId": "twinclean",
-      "name": "TwinClean",
-      "icon": "/assets/icons/twinclean.png?v=c43ec3df",
-      "tagline": "Finds exact duplicate files and lets you clean them safely.",
-      "category": "Utilities",
-      "color": "#ffc400",
-      "beta": false,
-      "requiresAccount": false,
-      "packageId": "com.pnsjy.twinclean",
-      "about": "TwinClean scans your device for exact duplicate files across photos, videos, audio and documents, grouping every match so you can review before cleaning. Every match is verified with a full SHA-256 checksum over the whole file -- identical content is the only thing that matches, never \"similar looking\" -- and Smart Select keeps the newest, best copy by default. Every file can be opened directly from the app to double-check before cleaning, and each duplicate group shows the exact evidence used to match it (size, checksum, byte-for-byte comparison). Cleaning moves files to an in-app Trash (restorable for 30 days) with single-file, whole-group, or restore-everything options, never deletes originals outright. No account and no sign-in: everything runs on your phone and nothing is sent to any server. The app checks for new versions on launch and installs updates directly in-app.",
-      "requirements": "Android 8.0 (Oreo) or newer. Distributed outside the Play Store -- Android will ask permission to install from this source the first time.",
-      "screenshots": [],
-      "platforms": {
-        "android": {
-          "appId": "twinclean",
-          "platform": "android",
-          "version": "1.13.0",
-          "build": 23,
-          "notes": "TwinClean 1.13.0 - Safer cleaning, Keep or Remove per copy, bottom tabs",
-          "sizeBytes": 62510913,
-          "sha256": "90822de7c98a68952ab38ee301fb297188c60a0763cd0cd115bdecf6edea52c4",
-          "fileName": "twinclean-publish.apk",
-          "createdAt": 1796529058462,
-          "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/twinclean/twinclean.apk"
-        }
-      }
-    },
-    {
       "appId": "wallpaper",
       "name": "Wallpapers",
       "icon": "/assets/icons/wallpaper.png?v=714ceede",
