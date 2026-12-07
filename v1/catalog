@@ -45,25 +45,25 @@
         "android-tv": {
           "appId": "moviebrowser",
           "platform": "android-tv",
-          "version": "1.12.3",
-          "build": 2049,
-          "notes": "Release v1.12.3: Android TV D-pad focusable dub pills, season years & grid badges",
+          "version": "1.12.4",
+          "build": 2050,
+          "notes": "Release v1.12.4: Fix NetMirror.art DNS/DoH on mobile 4G so full seasons & release years load on APK",
           "sizeBytes": 99387092,
-          "sha256": "15e6f90b56cea31c7e491030a6a3c0fd6cf75e538f142e8ced79201794b9a723",
+          "sha256": "21b70ed5bbf25b2ba70953b9bb8c4df76c72fb02c07e690bb7ef141737f84b7d",
           "fileName": "tv.apk",
-          "createdAt": 1796659633759,
+          "createdAt": 1796661240939,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/moviebrowser/MovieBrowser.apk"
         },
         "android-mobile": {
           "appId": "moviebrowser",
           "platform": "android-mobile",
-          "version": "1.12.3",
-          "build": 2049,
-          "notes": "Release v1.12.3: Android TV D-pad focusable dub pills, season years & grid badges",
+          "version": "1.12.4",
+          "build": 2050,
+          "notes": "Release v1.12.4: Fix NetMirror.art DNS/DoH on mobile 4G so full seasons & release years load on APK",
           "sizeBytes": 99387092,
-          "sha256": "15e6f90b56cea31c7e491030a6a3c0fd6cf75e538f142e8ced79201794b9a723",
+          "sha256": "21b70ed5bbf25b2ba70953b9bb8c4df76c72fb02c07e690bb7ef141737f84b7d",
           "fileName": "mobile.apk",
-          "createdAt": 1796659568566,
+          "createdAt": 1796661240939,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/moviebrowser/MovieBrowser.apk"
         },
         "linux": {
@@ -181,5 +181,5 @@
       }
     }
   ],
-  "generatedAt": 1796474880051
+  "generatedAt": "2026-12-07T16:34:00.939Z"
 }
