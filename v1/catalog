@@ -45,13 +45,13 @@
         "android-tv": {
           "appId": "moviebrowser",
           "platform": "android-tv",
-          "version": "1.12.0",
-          "build": 2046,
-          "notes": "Release v1.12.0: NetMirror.art dual-source support, merged search, Watchlist, Subtitles (CC) & Dubs",
-          "sizeBytes": 99321560,
-          "sha256": "653721151cdac7bfe4ca1290597038534c5018b802ec2acb6be99f7c77d23306",
+          "version": "1.12.1",
+          "build": 2047,
+          "notes": "Release v1.12.1: Smart canonical search grouping & automatic full-season episode merge",
+          "sizeBytes": 99387092,
+          "sha256": "c9b6319f5a1697c575047398727206c8e60b73be496d2f76582df7c245e99600",
           "fileName": "tv.apk",
-          "createdAt": 1796658633438,
+          "createdAt": 1796659014566,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/moviebrowser/MovieBrowser.apk"
         },
         "android-mobile": {
