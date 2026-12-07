@@ -17,13 +17,13 @@
         "android": {
           "appId": "mirrordrive",
           "platform": "android",
-          "version": "1.7.0",
-          "build": 65,
-          "notes": "Mirror 1.7.0 - Bottom tabs, an Activity screen and plain-word sync status",
-          "sizeBytes": 108651620,
-          "sha256": "9b1f597ec32af6ac48b345faedbc0efe457103b5a20be73ae39c2246921cbf8c",
+          "version": "1.8.0",
+          "build": 66,
+          "notes": "Mirror 1.8.0 - Modern UI and flow revamp with Light/Dark themes and Files hub",
+          "sizeBytes": 108963228,
+          "sha256": "4ce09d09ef02308d8effbf03c947ed08bdbbf36ec1382bc7f86bca90e54f028d",
           "fileName": "mirrordrive.apk",
-          "createdAt": 1796528860617,
+          "createdAt": 1796634950285,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/mirrordrive/mirrordrive.apk"
         }
       }
