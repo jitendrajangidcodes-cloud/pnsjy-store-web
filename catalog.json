@@ -57,13 +57,13 @@
         "android-mobile": {
           "appId": "moviebrowser",
           "platform": "android-mobile",
-          "version": "1.12.1",
-          "build": 2047,
-          "notes": "Release v1.12.1: Smart canonical search grouping & automatic full-season episode merge",
+          "version": "1.12.2",
+          "build": 2048,
+          "notes": "Release v1.12.2: Series year-range badges, per-season release years & duration cleanup",
           "sizeBytes": 99387092,
-          "sha256": "c9b6319f5a1697c575047398727206c8e60b73be496d2f76582df7c245e99600",
+          "sha256": "e9b090b6410137240778282d94b23c86adad2505cae80c067b8db7ee563b8b84",
           "fileName": "mobile.apk",
-          "createdAt": 1796658947486,
+          "createdAt": 1796659340525,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/moviebrowser/MovieBrowser.apk"
         },
         "linux": {
