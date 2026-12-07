@@ -45,25 +45,25 @@
         "android-tv": {
           "appId": "moviebrowser",
           "platform": "android-tv",
-          "version": "1.12.4",
-          "build": 2050,
-          "notes": "Release v1.12.4: Fix NetMirror.art DNS/DoH on mobile 4G so full seasons & release years load on APK",
-          "sizeBytes": 99387092,
-          "sha256": "21b70ed5bbf25b2ba70953b9bb8c4df76c72fb02c07e690bb7ef141737f84b7d",
+          "version": "1.12.5",
+          "build": 2051,
+          "notes": "Release v1.12.5: Consistent per-season release years via DNS lookup deduplication & season retry",
+          "sizeBytes": 99403476,
+          "sha256": "4767f977f2f31484edfc65b04caa8ceafb646d290d5d5cd11bab82cdb447ec0b",
           "fileName": "tv.apk",
-          "createdAt": 1796661240939,
+          "createdAt": 1796664203392,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/moviebrowser/MovieBrowser.apk"
         },
         "android-mobile": {
           "appId": "moviebrowser",
           "platform": "android-mobile",
-          "version": "1.12.4",
-          "build": 2050,
-          "notes": "Release v1.12.4: Fix NetMirror.art DNS/DoH on mobile 4G so full seasons & release years load on APK",
-          "sizeBytes": 99387092,
-          "sha256": "21b70ed5bbf25b2ba70953b9bb8c4df76c72fb02c07e690bb7ef141737f84b7d",
+          "version": "1.12.5",
+          "build": 2051,
+          "notes": "Release v1.12.5: Consistent per-season release years via DNS lookup deduplication & season retry",
+          "sizeBytes": 99403476,
+          "sha256": "4767f977f2f31484edfc65b04caa8ceafb646d290d5d5cd11bab82cdb447ec0b",
           "fileName": "mobile.apk",
-          "createdAt": 1796661240939,
+          "createdAt": 1796664203392,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/moviebrowser/MovieBrowser.apk"
         },
         "linux": {
@@ -181,5 +181,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-07T16:34:00.939Z"
+  "generatedAt": "2026-12-07T17:23:23.392Z"
 }
