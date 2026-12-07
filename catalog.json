@@ -57,13 +57,13 @@
         "android-mobile": {
           "appId": "moviebrowser",
           "platform": "android-mobile",
-          "version": "1.11.0",
-          "build": 2045,
-          "notes": "Movie Browser 1.11.0 - Phone tabs, a real Settings screen, friendlier messages",
-          "sizeBytes": 99025880,
-          "sha256": "cb76897f05558139ca750b3797acd1bd4ca95108df12049c8c31fd551d706b38",
+          "version": "1.12.0",
+          "build": 2046,
+          "notes": "Release v1.12.0: NetMirror.art dual-source support, merged search, Watchlist, Subtitles (CC) & Dubs",
+          "sizeBytes": 99321560,
+          "sha256": "653721151cdac7bfe4ca1290597038534c5018b802ec2acb6be99f7c77d23306",
           "fileName": "mobile.apk",
-          "createdAt": 1796528298622,
+          "createdAt": 1796658566967,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/moviebrowser/MovieBrowser.apk"
         },
         "linux": {
