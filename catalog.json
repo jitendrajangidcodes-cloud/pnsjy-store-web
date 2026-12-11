@@ -197,12 +197,12 @@
         "android": {
           "appId": "gplay",
           "platform": "android",
-          "build": 1,
-          "version": "1.0.0",
-          "notes": "GPlay 1.0.0 - Your Google Drive as a media player",
-          "sizeBytes": 4615325,
-          "sha256": "0ca1104ae7e59d62c756d8f1d54480eaac55e5cf0ad0bd9566aa6bebcd26a685",
-          "createdAt": 1797018915741,
+          "build": 2,
+          "version": "1.0.1",
+          "notes": "GPlay 1.0.1 - Sign-in and account fixes",
+          "sizeBytes": 4615321,
+          "sha256": "223a3553bebc3060cb4a8ab0738b4332f82229f7bd87f07f587c15e6526815c4",
+          "createdAt": 1797019454304,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/gplay/GPlay.apk"
         }
       }
