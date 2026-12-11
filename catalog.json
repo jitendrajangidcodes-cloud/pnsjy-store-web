@@ -141,13 +141,13 @@
         "android": {
           "appId": "store",
           "platform": "android",
-          "version": "2.6.2",
-          "build": 87,
-          "notes": "PNSJY Store 2.6.2 - Correct MirrorDrive icon offline",
-          "sizeBytes": 52383644,
-          "sha256": "90d92e2b8b1a38865fa0710c3d8faa85c972f72b7c4120965c3fa374c2ceea41",
+          "version": "2.6.3",
+          "build": 88,
+          "notes": "PNSJY Store 2.6.3 - GPlay is recognized",
+          "sizeBytes": 52375450,
+          "sha256": "1b610b92b16753654e439f9789a97107d8382ca4a7591220b15306c523187148",
           "fileName": "pnsjy-store.apk",
-          "createdAt": 1796534580539,
+          "createdAt": 1797019872058,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/store/pnsjy-store.apk"
         }
       }
