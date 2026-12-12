@@ -197,12 +197,12 @@
         "android": {
           "appId": "gplay",
           "platform": "android",
-          "build": 2,
-          "version": "1.0.1",
-          "notes": "GPlay 1.0.1 - Sign-in and account fixes",
-          "sizeBytes": 4615321,
-          "sha256": "223a3553bebc3060cb4a8ab0738b4332f82229f7bd87f07f587c15e6526815c4",
-          "createdAt": 1797019454304,
+          "build": 3,
+          "version": "1.1.0",
+          "notes": "GPlay 1.1.0 - Choose your GPlay folder",
+          "sizeBytes": 4631709,
+          "sha256": "fffba363ca9df1b3d850795545ed1b065e560714d47b66890ca7643874f8333e",
+          "createdAt": 1797044611270,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/gplay/GPlay.apk"
         }
       }
