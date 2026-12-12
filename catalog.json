@@ -113,13 +113,13 @@
         "android": {
           "appId": "reminder",
           "platform": "android",
-          "version": "3.5.0",
-          "build": 187,
-          "notes": "Reminder 3.5.0 - Location reminders that really ring, plus the right app icon",
-          "sizeBytes": 89528935,
-          "sha256": "93a7ba032950a12c235e8bd4ba364225a3a4f91362cea9f489d29649211f679e",
+          "version": "3.6.0",
+          "build": 188,
+          "notes": "Reminder 3.6.0 - Send a WhatsApp message when a reminder is due",
+          "sizeBytes": 90004167,
+          "sha256": "07c3358ef666c9c5dae8654999ec83dd71651c4c54da25568c00fab847d40780",
           "fileName": "reminder-publish.apk",
-          "createdAt": 1796534322049,
+          "createdAt": 1797046396924,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/reminder/Reminder.apk"
         }
       }
