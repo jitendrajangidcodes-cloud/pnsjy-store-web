@@ -113,13 +113,13 @@
         "android": {
           "appId": "reminder",
           "platform": "android",
-          "version": "3.6.0",
-          "build": 188,
-          "notes": "Reminder 3.6.0 - Send a WhatsApp message when a reminder is due",
-          "sizeBytes": 90004167,
-          "sha256": "07c3358ef666c9c5dae8654999ec83dd71651c4c54da25568c00fab847d40780",
+          "version": "3.6.1",
+          "build": 189,
+          "notes": "Location reminder reliability and quick editor options",
+          "sizeBytes": 90020551,
+          "sha256": "bc452117e16603f3c0df05492f4612b7d4a433979ea6eca63672faa8112c0198",
           "fileName": "reminder-publish.apk",
-          "createdAt": 1797046396924,
+          "createdAt": 1797254895716,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/reminder/Reminder.apk"
         }
       }
