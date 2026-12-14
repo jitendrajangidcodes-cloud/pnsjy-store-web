@@ -113,13 +113,13 @@
         "android": {
           "appId": "reminder",
           "platform": "android",
-          "version": "3.6.1",
-          "build": 189,
-          "notes": "Location reminder reliability and quick editor options",
-          "sizeBytes": 90020551,
-          "sha256": "bc452117e16603f3c0df05492f4612b7d4a433979ea6eca63672faa8112c0198",
+          "version": "3.7.0",
+          "build": 190,
+          "notes": "Reminder 2.0 UI redesign with Agenda, Activity, Smart Lists, and Light/Dark themes",
+          "sizeBytes": 89758407,
+          "sha256": "c0932b4cc2fb4194d8b31e652272c76a70576b27fb9040eeec3d87154b06ac40",
           "fileName": "reminder-publish.apk",
-          "createdAt": 1797254895716,
+          "createdAt": 1797260499830,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/reminder/Reminder.apk"
         }
       }
