@@ -1,7 +1,7 @@
 # pnsjy-store-web - Agent Operating Contract
 
 Repo-specific rules only. Architecture and feature registry: `CORE.md`; gotchas: `Learnings.md`.
-Global rules live in `all-in-one-private/AGENTS.md` - do not copy them here.
+Global rules live in `pnsjy-control/AGENTS.md` - do not copy them here.
 
 This repo is the **headless catalog, icon, and APK release hub** (`store.pnsjy.in`) for the native
 PNSJY Store Android app, plus a minimal direct Store APK download page at `index.html`.
