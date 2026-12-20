@@ -113,13 +113,13 @@
         "android": {
           "appId": "reminder",
           "platform": "android",
-          "version": "3.7.0",
-          "build": 190,
-          "notes": "Reminder 2.0 UI redesign with Agenda, Activity, Smart Lists, and Light/Dark themes",
-          "sizeBytes": 89758407,
-          "sha256": "c0932b4cc2fb4194d8b31e652272c76a70576b27fb9040eeec3d87154b06ac40",
+          "version": "3.8.0",
+          "build": 191,
+          "notes": "Reminder v5 redesign: plum and lilac theme, timeline, full-screen editor, Insights, and Android polish",
+          "sizeBytes": 89778943,
+          "sha256": "47bcfbfeb0e0ab6493f218fa7861fee1aa5a608402469553ff75ee778b88fccc",
           "fileName": "reminder-publish.apk",
-          "createdAt": 1797260499830,
+          "createdAt": 1797748718177,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/reminder/Reminder.apk"
         }
       }
