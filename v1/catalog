@@ -17,13 +17,13 @@
         "android": {
           "appId": "mirrordrive",
           "platform": "android",
-          "version": "1.8.0",
-          "build": 66,
-          "notes": "Mirror 1.8.0 - Modern UI and flow revamp with Light/Dark themes and Files hub",
-          "sizeBytes": 108963228,
-          "sha256": "4ce09d09ef02308d8effbf03c947ed08bdbbf36ec1382bc7f86bca90e54f028d",
+          "version": "1.9.0",
+          "build": 67,
+          "notes": "Mirror 1.9.0: Smart Docs (Local AI PDF Sync)",
+          "sizeBytes": 131747259,
+          "sha256": "4c7fee5e02798a2cb45fa7a1acc514f75c1ec7f36454c43537c90989cda9a231",
           "fileName": "mirrordrive.apk",
-          "createdAt": 1796634950285,
+          "createdAt": 1797869497210,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/mirrordrive/mirrordrive.apk"
         }
       }
