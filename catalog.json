@@ -17,13 +17,13 @@
         "android": {
           "appId": "mirrordrive",
           "platform": "android",
-          "version": "1.10.0",
-          "build": 68,
-          "notes": "Mirror 1.10.0: PNSJY ID Auth for Smart Docs",
-          "sizeBytes": 131845695,
-          "sha256": "2ff9eb14df8b047be77e02d23a19776f505e47575e514302b27cf4f847a5cb5e",
+          "version": "1.11.0",
+          "build": 69,
+          "notes": "Mirror 1.11.0: Smart Docs Discovery and One-Way Phone-to-Drive Sync",
+          "sizeBytes": 131878459,
+          "sha256": "9073b4200aaa95564de714cb16ac142afbc717ad8bb065c25a51b1a981154616",
           "fileName": "mirrordrive.apk",
-          "createdAt": 1797871284998,
+          "createdAt": 1797873310043,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/mirrordrive/mirrordrive.apk"
         }
       }
