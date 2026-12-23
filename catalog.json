@@ -113,13 +113,13 @@
         "android": {
           "appId": "reminder",
           "platform": "android",
-          "version": "3.9.2",
-          "build": 195,
-          "notes": "Reminder v3.9.2",
-          "sizeBytes": 89799760,
-          "sha256": "45ee563e7951181602acfe48ba95ebbcafb67f35198d2c9d9fd1ff3b37634f8c",
+          "version": "3.9.3",
+          "build": 196,
+          "notes": "Reminder v3.9.3",
+          "sizeBytes": 89865296,
+          "sha256": "3ffb443a5bef7a1b60ad45a17333fff18cccd9cb5e9bf95fb57dcbb68e831d24",
           "fileName": "reminder-publish.apk",
-          "createdAt": 1798000919925,
+          "createdAt": 1798052845223,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/reminder/Reminder.apk"
         }
       }
