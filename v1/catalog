@@ -113,13 +113,13 @@
         "android": {
           "appId": "reminder",
           "platform": "android",
-          "version": "3.8.1",
-          "build": 192,
-          "notes": "Updated Reminder app icon to v2",
-          "sizeBytes": 89713744,
-          "sha256": "1200a74a984ce10a1319e329d3aebccc2b95b1c859a16be6fab07a661d0eb873",
+          "version": "3.9.0",
+          "build": 193,
+          "notes": "Voice reminder input and lightweight Rust voice parser endpoint",
+          "sizeBytes": 89783376,
+          "sha256": "a15cec114e59aee77180fec0db8c4aadcac1242744ca25652e14387fff10b7b9",
           "fileName": "reminder-publish.apk",
-          "createdAt": 1797784504629,
+          "createdAt": 1797992214433,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/reminder/Reminder.apk"
         }
       }
