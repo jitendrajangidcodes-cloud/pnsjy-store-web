@@ -113,13 +113,13 @@
         "android": {
           "appId": "reminder",
           "platform": "android",
-          "version": "3.9.1",
-          "build": 194,
-          "notes": "Main-page voice reminder button with full editor prefill",
-          "sizeBytes": 89783376,
-          "sha256": "7190567e8b461b9dad392f4764ad736bed18bb4cb94a9fc6050dad1f97e65f17",
+          "version": "3.9.2",
+          "build": 195,
+          "notes": "Reminder v3.9.2",
+          "sizeBytes": 89799760,
+          "sha256": "45ee563e7951181602acfe48ba95ebbcafb67f35198d2c9d9fd1ff3b37634f8c",
           "fileName": "reminder-publish.apk",
-          "createdAt": 1797993073103,
+          "createdAt": 1798000919925,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/reminder/Reminder.apk"
         }
       }
