@@ -113,13 +113,13 @@
         "android": {
           "appId": "reminder",
           "platform": "android",
-          "version": "3.9.0",
-          "build": 193,
-          "notes": "Voice reminder input and lightweight Rust voice parser endpoint",
+          "version": "3.9.1",
+          "build": 194,
+          "notes": "Main-page voice reminder button with full editor prefill",
           "sizeBytes": 89783376,
-          "sha256": "a15cec114e59aee77180fec0db8c4aadcac1242744ca25652e14387fff10b7b9",
+          "sha256": "7190567e8b461b9dad392f4764ad736bed18bb4cb94a9fc6050dad1f97e65f17",
           "fileName": "reminder-publish.apk",
-          "createdAt": 1797992214433,
+          "createdAt": 1797993073103,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/reminder/Reminder.apk"
         }
       }
