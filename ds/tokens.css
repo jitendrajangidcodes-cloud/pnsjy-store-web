@@ -195,26 +195,6 @@
     --pnsjy-on-primary-container: #D1FAE5;
   }
 }
-:root[data-brand="cardvault"] {
-  --pnsjy-primary: #1D4ED8;
-  --pnsjy-on-primary: #FFFFFF;
-  --pnsjy-primary-container: #DBEAFE;
-  --pnsjy-on-primary-container: #1E3A8A;
-}
-:root[data-brand="cardvault"][data-theme="dark"] {
-  --pnsjy-primary: #60A5FA;
-  --pnsjy-on-primary: #0A192F;
-  --pnsjy-primary-container: #1E40AF;
-  --pnsjy-on-primary-container: #DBEAFE;
-}
-@media (prefers-color-scheme: dark) {
-  :root[data-brand="cardvault"]:not([data-theme="light"]) {
-    --pnsjy-primary: #60A5FA;
-    --pnsjy-on-primary: #0A192F;
-    --pnsjy-primary-container: #1E40AF;
-    --pnsjy-on-primary-container: #DBEAFE;
-  }
-}
 :root[data-brand="solar"] {
   --pnsjy-primary: #B45309;
   --pnsjy-on-primary: #FFFFFF;
