@@ -141,13 +141,13 @@
         "android": {
           "appId": "store",
           "platform": "android",
-          "version": "2.6.3",
-          "build": 88,
-          "notes": "PNSJY Store 2.6.3 - GPlay is recognized",
-          "sizeBytes": 52375450,
-          "sha256": "1b610b92b16753654e439f9789a97107d8382ca4a7591220b15306c523187148",
+          "version": "2.7.0",
+          "build": 89,
+          "notes": "PNSJY Store 2.7.0 - Hands-free updates",
+          "sizeBytes": 53092910,
+          "sha256": "b2dc8fe09d85ecc7c1260bab4f449f7eeb6766d61111a8d953c62679565bfbfc",
           "fileName": "pnsjy-store.apk",
-          "createdAt": 1797019872058,
+          "createdAt": 1798181632225,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/store/pnsjy-store.apk"
         }
       }
