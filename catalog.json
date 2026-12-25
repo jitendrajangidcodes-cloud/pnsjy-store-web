@@ -141,13 +141,13 @@
         "android": {
           "appId": "store",
           "platform": "android",
-          "version": "2.7.1",
-          "build": 90,
-          "notes": "PNSJY Store 2.7.1 - The Store updates itself",
-          "sizeBytes": 53092906,
-          "sha256": "876b7317676e4141d58154531db3a8ab1e809ca53d1ea9a00fd2340668b5d28a",
+          "version": "2.8.0",
+          "build": 91,
+          "notes": "PNSJY Store 2.8.0 - Private apps for the owner",
+          "sizeBytes": 53174862,
+          "sha256": "fa8106981618061ed0bee72cf9872c7ea975bb416badab03b2ab8081ea483acb",
           "fileName": "pnsjy-store.apk",
-          "createdAt": 1798183389112,
+          "createdAt": 1798192957167,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/store/pnsjy-store.apk"
         }
       }
