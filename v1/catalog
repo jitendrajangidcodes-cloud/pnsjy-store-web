@@ -17,13 +17,13 @@
         "android": {
           "appId": "mirrordrive",
           "platform": "android",
-          "version": "1.13.0",
-          "build": 71,
-          "notes": "Mirror 1.13.0: Smart Docs reliability and review fixes",
-          "sizeBytes": 132731027,
-          "sha256": "aa35c40c1bca6aaf87404d4b9346f3ca350b814c2fd4d949dd8f46a9c6558c0e",
+          "version": "1.14.0",
+          "build": 72,
+          "notes": "Mirror 1.14.0: Automatic Smart Docs and sync that keeps running",
+          "sizeBytes": 132829279,
+          "sha256": "46181a9138f25912f8fc0e246bccdb3b65ed451655e082f697ab2a83dd74be02",
           "fileName": "mirrordrive.apk",
-          "createdAt": 1798053915333,
+          "createdAt": 1798179569064,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/mirrordrive/mirrordrive.apk"
         }
       }
