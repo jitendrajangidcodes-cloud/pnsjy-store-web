@@ -197,12 +197,12 @@
         "android": {
           "appId": "gplay",
           "platform": "android",
-          "build": 3,
-          "version": "1.1.0",
-          "notes": "GPlay 1.1.0 - Choose your GPlay folder",
-          "sizeBytes": 4631709,
-          "sha256": "fffba363ca9df1b3d850795545ed1b065e560714d47b66890ca7643874f8333e",
-          "createdAt": 1797044611270,
+          "build": 4,
+          "version": "1.2.0",
+          "notes": "GPlay 1.2.0 - Even volume, steadier playback and a new look",
+          "sizeBytes": 4665545,
+          "sha256": "a960f771ffc136a4d948a95b8a74d71bd40a5b9b88b3451fe1a677db4d0f182a",
+          "createdAt": 1798184244657,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/gplay/GPlay.apk"
         }
       }
