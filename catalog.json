@@ -141,13 +141,13 @@
         "android": {
           "appId": "store",
           "platform": "android",
-          "version": "2.7.0",
-          "build": 89,
-          "notes": "PNSJY Store 2.7.0 - Hands-free updates",
-          "sizeBytes": 53092910,
-          "sha256": "b2dc8fe09d85ecc7c1260bab4f449f7eeb6766d61111a8d953c62679565bfbfc",
+          "version": "2.7.1",
+          "build": 90,
+          "notes": "PNSJY Store 2.7.1 - The Store updates itself",
+          "sizeBytes": 53092906,
+          "sha256": "876b7317676e4141d58154531db3a8ab1e809ca53d1ea9a00fd2340668b5d28a",
           "fileName": "pnsjy-store.apk",
-          "createdAt": 1798181632225,
+          "createdAt": 1798183389112,
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/store/pnsjy-store.apk"
         }
       }
