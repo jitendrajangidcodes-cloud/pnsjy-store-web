@@ -206,34 +206,6 @@
           "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/gplay/GPlay.apk"
         }
       }
-    },
-    {
-      "appId": "alerts",
-      "name": "PNSJY Alerts",
-      "icon": "/assets/icons/alerts.png?v=2b021e87",
-      "tagline": "Alerts from your PNSJY apps, as notifications on your phone.",
-      "category": "Utilities",
-      "color": "#0f766e",
-      "beta": false,
-      "requiresAccount": true,
-      "packageId": "com.pnsjy.alerts",
-      "about": "PNSJY Alerts shows alerts from your PNSJY apps (price targets, solar plant problems, stock calls and more) as phone notifications, with an inbox you can look back through. Sign in with your PNSJY email, then pick the PNSJY Alerts app in the settings of the app that should send here. Urgent alerts ring louder. The app keeps its own connection to our server and uses no Google push service; allow it to run in the background so alerts arrive on time.",
-      "requirements": "Android 8.0 (Oreo) or newer. A PNSJY account.",
-      "screenshots": [],
-      "platforms": {
-        "android": {
-          "appId": "alerts",
-          "platform": "android",
-          "version": "1.0.0",
-          "build": 1,
-          "notes": "PNSJY Alerts 1.0.0 - Alerts from your PNSJY apps on your phone",
-          "sizeBytes": 53372625,
-          "sha256": "dec344cca24398db8cc8e5598304b45545015e054167068737c9369280f9f564",
-          "fileName": "PNSJY-Alerts.apk",
-          "createdAt": 1798335042184,
-          "downloadPath": "https://github.com/jitendrajangidcodes-cloud/pnsjy-store-web/releases/download/alerts/PNSJY-Alerts.apk"
-        }
-      }
     }
   ],
   "generatedAt": "2026-12-07T17:23:23.392Z"
